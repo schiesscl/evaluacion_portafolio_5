@@ -51,14 +51,16 @@
           "_rbQf-ZPpq_u6GVUU-IH6",
           "ype0fIy2l6elB718BTZc-",
           "QOTUEApx32P1Kgr7DMWbr",
-          "fiOfsD8NyCbnwV7AtvGaD"
+          "fiOfsD8NyCbnwV7AtvGaD",
+          "soetoqzpWJDvE2F-Is34x"
         ],
         "seqColumnIds": [
           "tEevbDOqfoEzWnylzCMX-",
           "_rbQf-ZPpq_u6GVUU-IH6",
           "ype0fIy2l6elB718BTZc-",
           "QOTUEApx32P1Kgr7DMWbr",
-          "fiOfsD8NyCbnwV7AtvGaD"
+          "fiOfsD8NyCbnwV7AtvGaD",
+          "soetoqzpWJDvE2F-Is34x"
         ],
         "ui": {
           "x": 189,
@@ -69,7 +71,7 @@
           "color": ""
         },
         "meta": {
-          "updateAt": 1758313506606,
+          "updateAt": 1758315977966,
           "createAt": 1758313286679
         }
       },
@@ -79,24 +81,28 @@
         "comment": "",
         "columnIds": [
           "V0FRoXILsbUOckOEq3GMM",
+          "1N7kemOsuVDNlX3_CDera",
+          "hjVEJbStvo32C5ZYSs4K1",
           "GvjHJgCsIBZmZEt-998fT",
-          "1N7kemOsuVDNlX3_CDera"
+          "38-KkDW6bk5gRQUvBVJvZ"
         ],
         "seqColumnIds": [
           "V0FRoXILsbUOckOEq3GMM",
+          "1N7kemOsuVDNlX3_CDera",
+          "hjVEJbStvo32C5ZYSs4K1",
           "GvjHJgCsIBZmZEt-998fT",
-          "1N7kemOsuVDNlX3_CDera"
+          "38-KkDW6bk5gRQUvBVJvZ"
         ],
         "ui": {
-          "x": 214,
-          "y": 558,
+          "x": 124,
+          "y": 567,
           "zIndex": 55,
           "widthName": 60,
           "widthComment": 60,
           "color": ""
         },
         "meta": {
-          "updateAt": 1758313603103,
+          "updateAt": 1758316289298,
           "createAt": 1758313511244
         }
       }
@@ -261,6 +267,66 @@
           "updateAt": 1758313597660,
           "createAt": 1758313584247
         }
+      },
+      "soetoqzpWJDvE2F-Is34x": {
+        "id": "soetoqzpWJDvE2F-Is34x",
+        "tableId": "5pomXkXm5aMbfkuOVpHel",
+        "name": "fecha_registro",
+        "comment": "",
+        "dataType": "DATETIME",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 76,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758315987587,
+          "createAt": 1758315977966
+        }
+      },
+      "hjVEJbStvo32C5ZYSs4K1": {
+        "id": "hjVEJbStvo32C5ZYSs4K1",
+        "tableId": "AuyXQuCRkJLY3JNhiyju7",
+        "name": "total_pedido",
+        "comment": "",
+        "dataType": "INT",
+        "default": "0",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 69,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758316029377,
+          "createAt": 1758316004814
+        }
+      },
+      "38-KkDW6bk5gRQUvBVJvZ": {
+        "id": "38-KkDW6bk5gRQUvBVJvZ",
+        "tableId": "AuyXQuCRkJLY3JNhiyju7",
+        "name": "estado_pedido",
+        "comment": "",
+        "dataType": "ENUM('Pendiente','Procesado','Cancelado')",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 80,
+          "widthComment": 60,
+          "widthDataType": 228,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1758316078483,
+          "createAt": 1758316043130
+        }
       }
     },
     "relationshipEntities": {
@@ -275,7 +341,7 @@
             "tEevbDOqfoEzWnylzCMX-"
           ],
           "x": 428.5,
-          "y": 278,
+          "y": 302,
           "direction": 8
         },
         "end": {
@@ -283,8 +349,8 @@
           "columnIds": [
             "1N7kemOsuVDNlX3_CDera"
           ],
-          "x": 429.5,
-          "y": 558,
+          "x": 427,
+          "y": 567,
           "direction": 4
         },
         "meta": {

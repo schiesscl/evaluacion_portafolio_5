@@ -1,6 +1,7 @@
-DROP DATABASE IF EXISTS ejemplo1;
-CREATE DATABASE ejemplo1;
-USE ejemplo1;
+DROP DATABASE IF EXISTS requerimiento1;
+CREATE DATABASE requerimiento1;
+USE requerimiento1;
+
 
 
 CREATE TABLE Clientes
@@ -10,6 +11,7 @@ CREATE TABLE Clientes
   direccion          VARCHAR(128) NOT NULL,
   correo_electronico VARCHAR(128) NOT NULL,
   telefono           VARCHAR(16)  NOT NULL,
+  fecha_registro     DATETIME     NOT NULL,
   PRIMARY KEY (id_cliente)
 );
 
@@ -18,9 +20,11 @@ ALTER TABLE Clientes
 
 CREATE TABLE Pedidos
 (
-  id_pedido    INT      NOT NULL AUTO_INCREMENT,
-  fecha_pedido DATETIME NOT NULL,
-  id_cliente   INT      NOT NULL,
+  id_pedido     INT                                       NOT NULL AUTO_INCREMENT,
+  id_cliente    INT                                       NOT NULL,
+  total_pedido  INT                                       NOT NULL DEFAULT 0,
+  fecha_pedido  DATETIME                                  NOT NULL,
+  estado_pedido ENUM('Pendiente','Procesado','Cancelado') NOT NULL,
   PRIMARY KEY (id_pedido)
 );
 
@@ -29,24 +33,3 @@ ALTER TABLE Pedidos
     FOREIGN KEY (id_cliente)
     REFERENCES Clientes (id_cliente);
 
-INSERT INTO Clientes (nombre_cliente, direccion, correo_electronico, telefono) VALUES
-('Juan Perez', 'Calle Falsa 123', 'k4F5M@example.com', '1234567890'),
-('Maria Gomez', 'Avenida Siempre Viva 742', '1QhZ0@example.com', '9876543210'),
-('Carlos Sanchez', 'Boulevard de los Sueños Rotos 456', 'WwM0D@example.com', '5555555555');
-
-INSERT INTO Pedidos (fecha_pedido, id_cliente) VALUES
-('2023-10-01 10:00:00', 1),
-('2023-10-02 11:30:00', 2),
-('2023-10-03 14:15:00', 1),
-('2023-10-04 09:45:00', 3),
-('2023-10-05 16:20:00', 2),
-('2023-10-06 12:10:00', 1),
-('2023-10-07 13:00:00', 3),
-('2023-10-08 15:30:00', 2),
-('2023-10-09 11:15:00', 1),
-('2023-10-10 10:50:00', 3);
-
-SELECT p.id_pedido, p.fecha_pedido, c.nombre_cliente
-FROM pedidos p
-JOIN clientes c ON p.id_cliente = c.id_cliente
-WHERE c.id_cliente = 1;
