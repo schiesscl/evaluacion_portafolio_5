@@ -4,8 +4,8 @@
 
 Este requerimiento muestra los **elementos fundamentales de una BD relacional**:
 
-- **Tablas**: `clientes`, `pedidos`
-- **Campos**: `id_cliente`, `nombre`, `direccion`, etc.
+- **Tablas**: `Clientes`, `Pedidos`
+- **Campos**: `id_cliente`, `nombre_cliente`, `direccion`, etc.
 - **Registros**: filas con datos reales.
 - **PK**: `id_cliente`, `id_pedido`
 - **FK**: `id_cliente` en `pedidos` que referencia a `clientes`.
